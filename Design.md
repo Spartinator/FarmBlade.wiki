@@ -1,1 +1,1 @@
-[To Be Filled In]
+***This article is a stub. If you wish to contribute to this please message Sparticle999 as Loganator is incompetent.***
